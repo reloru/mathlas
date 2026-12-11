@@ -46,7 +46,7 @@ test = ["pytest>=7"]                            # the CPU-only airtight regressi
 # Dev tooling. black is PINNED to the exact version the repo was formatted with so
 # `black --check` matches the committed style and never proposes a noisy reformat
 # of pre-existing code (a newer/older black would reflow untouched files).
-dev = ["pytest>=7", "black==26.5.1"]
+dev = ["pytest>=7", "black==26.10.1"]
 
 [project.scripts]
 mathlas = "mathlas.cli:main"
@@ -56,7 +56,7 @@ mathlas-mcp = "mathlas.server:main"
 include = ["mathlas*"]
 
 [tool.black]
-# Pinned to black==26.5.1 (see the [dev] extra). 88-col default. Only ever run the
+# Pinned to black==26.10.1 (see the [dev] extra). 88-col default. Only ever run the
 # PINNED black: a different release reflows untouched, pre-existing files and
 # produces a noisy, spurious diff. The vendored `reference/` tree is gitignored and
 # black skips it automatically.
